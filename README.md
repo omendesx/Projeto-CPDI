@@ -65,31 +65,13 @@ git clone https://github.com/omendesx/Projeto-CPDI.git
 cd Projeto-CPDI
 ```
 
-### 4. Criar um ambiente virtual (opcional)
-
-```bash
-python -m venv .venv
-```
-
-Ativar no Windows:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-Ativar no Linux ou macOS:
-
-```bash
-source .venv/bin/activate
-```
-
-### 5. Instalar as dependências
+### 4. Instalar as dependências
 
 ```bash
 pip install streamlit pandas plotly
 ```
 
-### 6. Executar a aplicação
+### 5. Executar a aplicação
 
 ```bash
 python -m streamlit run codigo.py
@@ -177,20 +159,6 @@ tabela_vendas.to_csv(arquivo_vendas, index=False)
 - Utilização de bibliotecas externas.
 - Persistência de dados.
 - Versionamento de código com Git e GitHub.
-
-## 🔮 Melhorias Futuras
-
-- [ ] Implementar edição de vendas.
-- [ ] Permitir exclusão de registros específicos.
-- [ ] Validar os campos do formulário.
-- [ ] Impedir exclusões quando a tabela estiver vazia.
-- [ ] Adicionar filtros por data, vendedor e produto.
-- [ ] Implementar autenticação de usuários.
-- [ ] Integrar com um banco de dados.
-- [ ] Exportar relatórios em Excel e PDF.
-- [ ] Implementar controle de estoque.
-- [ ] Adicionar novos indicadores ao dashboard.
-- [ ] Aprimorar a interface da aplicação.
 
 ## 🎯 Objetivo Educacional
 
